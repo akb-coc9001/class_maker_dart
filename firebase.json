@@ -1,0 +1,37 @@
+{
+    "hosting": {
+        "public": "build/web",
+         "site": "class-maker-dart",
+        "ignore": [
+            "firebase.json",
+            "**/.*",
+            "**/node_modules/**"
+        ],
+        "rewrites": [
+            {
+                "source": "**",
+                "destination": "/index.html"
+            }
+        ]
+    },
+    "flutter": {
+        "platforms": {
+            "android": {
+                "default": {
+                    "projectId": "class-maker-dart",
+                    "appId": "1:884434799355:android:dde4f4c677e8570a663e5e",
+                    "fileOutput": "android/app/google-services.json"
+                }
+            },
+            "dart": {
+                "lib/firebase_options.dart": {
+                    "projectId": "class-maker-dart",
+                    "configurations": {
+                        "android": "1:884434799355:android:dde4f4c677e8570a663e5e",
+                        "web": "1:884434799355:web:e68c8b86273ae9ab663e5e"
+                    }
+                }
+            }
+        }
+    }
+}
